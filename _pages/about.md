@@ -39,6 +39,32 @@ Feel free to [contact me](shiwei.wu@u.nus.edu) if you're interested in HCI or my
 
 <span class='anchor' id='-publications'></span>
 # 📝 Academic Papers
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src='images/designlayer.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Designing After Generation: Inspecting and Revising Design Choices in AI-Generated Interfaces]()
+
+**Shiwei Wu**, [Zhiqing Wang\*](https://www.zhiqingwang.me/), [Yuhan Zeng\*](https://y-tsang.github.io/), [Yuheng Liu](https://liuyh357.github.io/), [Yi-Chieh Lee](https://www.yclee.net/)
+
+[**Project to appear**]() 
+[**Arxiv to appear**]()
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CHI 2027</div><img src='images/peerception.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Peerception: Scaffolding Critical Paper Reading with Open Peer Review]()
+
+Le Chen, Yinrui Huang, Zihang Han, **Shiwei Wu**, Xueyang Wu, [Shuai Ma](https://shuaima.cc/), [Zhenhui Peng](https://zhenhuipeng.com/)
+
+[**Project to appear**]() 
+[**Arxiv to appear**]()
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">DIS 2026</div><img src='images/consearcher.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
