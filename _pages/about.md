@@ -24,16 +24,17 @@ Feel free to [contact me](shiwei.wu@u.nus.edu) if you're interested in HCI or my
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *2026.12.18*: &nbsp; 🎉🎉 One paper: "Designing After Generation: Inspecting and Revising Design Choices in AI-Generated Interfaces" is conditionally accepted to **CHI 2027**. Thanks to Prof. Yi-Chieh Lee, Zhiqing, Yuhan, and Yuheng.
 - *2026.06.13*: &nbsp; I attended DIS26 in Singapore 🇸🇬 and presented our paper with Xinyue.
 - *2026.04.13*: &nbsp; I attended CHI26 in Barcelona, Spain 🇪🇸 and presented our paper.
-- *2026.03.19*: &nbsp; 🎉🎉 One paper: "ConSearcher: Supporting Conversational Information Seeking in Online Communities with Member Personas" is conditionally accepted to **DIS 2026**. Huge thanks to Prof.Zhenhui Peng, Xinyue, Yuheng, Dr.Xingbo Wang, Prof.Chuhan Shi, Dr.Qingyu Guo and Dr.Longfei Chen.
-- *2026.01.16*: &nbsp; 🎉🎉 One paper: "InkIdeator: Supporting Chinese-Style Visual Design Ideation via AI-Infused Exploration of Chinese Paintings" is conditionally accepted to **CHI 2026**. Thanks to Prof.Zhenhui Peng, Prof.Xiaojuan Ma, Prof.Wei Zeng, Dr.Ziyao Gao.
+- *2026.03.19*: &nbsp; 🎉🎉 One paper: "ConSearcher: Supporting Conversational Information Seeking in Online Communities with Member Personas" is conditionally accepted to **DIS 2026**. Huge thanks to Prof. Zhenhui Peng, Xinyue, Yuheng, Dr. Xingbo Wang, Prof. Chuhan Shi, Dr.Qingyu Guo and Dr.Longfei Chen.
+- *2026.01.16*: &nbsp; 🎉🎉 One paper: "InkIdeator: Supporting Chinese-Style Visual Design Ideation via AI-Infused Exploration of Chinese Paintings" is conditionally accepted to **CHI 2026**. Thanks to Prof. Zhenhui Peng, Prof.Xiaojuan Ma, Prof. Wei Zeng, Dr. Ziyao Gao and other members!
 - *2025.11.21*: &nbsp; I attended ICHEC25 in Singapore 🇸🇬 and am thankful for the inspiration from the workshop and meaningful conversations with senior peers.
 - *2025.10.18*: &nbsp; I attended CSCW25 in Bergen, Norway 🇳🇴 and presented our papers.
-- *2025.03.26*: &nbsp;🎉🎉 One paper: "Exploring the Usage of Generative AI for Group Project-Based Offline Art Courses in Elementary Schools" is accepted to **CSCW 2025**. Congrat to Zhiqing Wang, Haoxiang Fan, Qiaoyi Chen, Yongqi Liang, and Prof.Zhenhui Peng
+- *2025.03.26*: &nbsp;🎉🎉 One paper: "Exploring the Usage of Generative AI for Group Project-Based Offline Art Courses in Elementary Schools" is accepted to **CSCW 2025**. Congrat to Zhiqing Wang, Haoxiang Fan, Qiaoyi Chen, Yongqi Liang, and Prof. Zhenhui Peng
 - *2025.01.21*: &nbsp;🎉🎉 Tsinghua Intern.
-- *2024.11.23*: &nbsp;🎉🎉 One paper: "ComViewer: An Interactive Visual Tool to Help Viewers Seek Social Support in Online Mental Health Communities" is accepted to **CSCW 2025**. Thanks to Prof.Zhenhui Peng, Prof.Chuhan Shi, and Mingxiang Wang.
-- *2024.03.16*: &nbsp;🎉🎉 One paper: "Understanding the Features of Text-Image Posts and Their Received Social Support in Online Grief Support Communities." is accepted to **ICWSM 2024**. Congrat to Shuailin Li, Tianjian Liu, Han Zhang, Qingyu Guo, and Prof.Zhenhui Peng
+- *2024.11.23*: &nbsp;🎉🎉 One paper: "ComViewer: An Interactive Visual Tool to Help Viewers Seek Social Support in Online Mental Health Communities" is accepted to **CSCW 2025**. Thanks to Prof.Zhenhui Peng, Prof. Chuhan Shi, and Mingxiang Wang.
+- *2024.03.16*: &nbsp;🎉🎉 One paper: "Understanding the Features of Text-Image Posts and Their Received Social Support in Online Grief Support Communities." is accepted to **ICWSM 2024**. Congrat to Shuailin Li, Tianjian Liu, Han Zhang, Qingyu Guo, and Prof. Zhenhui Peng
 
 <span class='anchor' id='-publications'></span>
 # 📝 Academic Papers
