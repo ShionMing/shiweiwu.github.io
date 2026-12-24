@@ -25,7 +25,7 @@ Feel free to [contact me](shiwei.wu@u.nus.edu) if you're interested in HCI or my
 <span class='anchor' id='news'></span>
 # 🔥 News
 - *2026.12.18*: &nbsp; 🎉🎉 One paper: "Designing After Generation: Inspecting and Revising Design Choices in AI-Generated Interfaces" is conditionally accepted to **CHI 2027**. Thanks to Prof. Yi-Chieh Lee, Zhiqing, Yuhan, and Yuheng!
-- *2026.12.18*: &nbsp; 🎉🎉 One co-authored paper: "Peerception: Scaffolding Critical Paper Reading with Open Peer Review" is conditionally accepted to **CHI 2027**. Congrat to Prof. Zhenhui Peng and Le Chen!
+- *2026.12.18*: &nbsp; 🎉🎉 One co-authored paper: "Peerception: Scaffolding Critical Paper Reading with Open Peer Review" is conditionally accepted to **CHI 2027**. Congrat to Le Chen and Prof. Zhenhui Peng!
 - *2026.06.13*: &nbsp; I attended DIS26 in Singapore 🇸🇬 and presented our paper with Xinyue.
 - *2026.04.13*: &nbsp; I attended CHI26 in Barcelona, Spain 🇪🇸 and presented our paper.
 - *2026.03.19*: &nbsp; 🎉🎉 One paper: "ConSearcher: Supporting Conversational Information Seeking in Online Communities with Member Personas" is conditionally accepted to **DIS 2026**. Huge thanks to Prof. Zhenhui Peng, Xinyue, Yuheng, Dr. Xingbo Wang, Prof. Chuhan Shi, Dr.Qingyu Guo and Dr.Longfei Chen.
