@@ -70,7 +70,7 @@ Le Chen, Yinrui Huang, Zihang Han, **Shiwei Wu**, Xueyang Wu, [Shuai Ma](https:/
 
 [ConSearcher: Supporting Conversational Information Seeking in Online Communities with Member Personas]()
 
-**Shiwei Wu**, Xinyue Chen, Yuheng Liu, [Xingbo Wang](https://andy-xingbowang.com/), [Qingyu Guo]([https://qingyuguo.github.io/](https://scholar.google.com/citations?hl=zh-CN&user=4Y2pzk0AAAAJ&view_op=list_works&sortby=pubdate)), [Longfei Chen](https://chenlf126.github.io/), [Chuhan Shi](https://shichuhan.github.io/), [Zhenhui Peng](https://zhenhuipeng.com/)
+**Shiwei Wu**, [Xinyue Chen](https://chloec857.github.io/), [Yuheng Liu](https://liuyh357.github.io/), [Xingbo Wang](https://andy-xingbowang.com/), [Qingyu Guo]([https://qingyuguo.github.io/](https://scholar.google.com/citations?hl=zh-CN&user=4Y2pzk0AAAAJ&view_op=list_works&sortby=pubdate)), [Longfei Chen](https://chenlf126.github.io/), [Chuhan Shi](https://shichuhan.github.io/), [Zhenhui Peng](https://zhenhuipeng.com/)
 
 [**Project to appear**]() 
 [**Arxiv**](https://arxiv.org/abs/2603.19747)
