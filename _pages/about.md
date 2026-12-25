@@ -127,9 +127,9 @@ Shuailin Li, **Shiwei Wu**, [Tianjian Liu](https://scholar.google.com/citations?
 - [Human-AI collaboration] Zipeng Zhang, **Shiwei Wu**, [Shuai Ma](https://shuaima.cc/), Ran Ran, Qingyang Zhou, KIN WANG LAU, Ranrui Ma, [Jiaye Leng](https://jiayeleng.github.io/), Jian Zeng, [Zhenhui Peng](https://zhenhuipeng.com/), [Chun Yu](https://pi.cs.tsinghua.edu.cn/lab/people/ChunYu/).
 
 <span class='anchor' id='honors-and-awards'></span>  
-# 🎖 Honors and Awards
-- *2024* Third Prize, “Huawei Cup” The 20th China post-graduate mathematical contest in modeling
-- *2023* Provincial-Level Merit Student and Outstanding Graduate (Top 1%)
+# Academic Services
+- Reviewers: ACM CHI 2027\*, 2026, 2025 LBW; ACM UIST 2025\*, 2026\*. \* Special Recognitions for Outstanding Reviews
+- Student Volunteer: 🇳🇴 CSCW 2025
 
 <span class='anchor' id='education'></span>
 
