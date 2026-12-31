@@ -123,14 +123,10 @@ Shuailin Li, **Shiwei Wu**, [Tianjian Liu](https://scholar.google.com/citations?
 </div>
 </div>
 
-<span class='anchor' id='honors-and-awards'></span>  
+<span class='anchor' id='services'></span>  
 # Academic Services
 - Reviewers: ACM CHI 2027\*, 2026, 2025 LBW; ACM UIST 2025\*, 2026\*. \* Special Recognitions for Outstanding Reviews
 - Student Volunteer: 🇳🇴 CSCW 2025
 
-<span class='anchor' id='education'></span>
-
-
-<span class='anchor' id='internships'></span>
 
 
