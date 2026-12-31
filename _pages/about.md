@@ -132,7 +132,5 @@ Shuailin Li, **Shiwei Wu**, [Tianjian Liu](https://scholar.google.com/citations?
 
 
 <span class='anchor' id='internships'></span>
-# 💻 Internships
-- *2025.01 - 2025.04*, [Pervasive HCI Lab](https://pi.cs.tsinghua.edu.cn/), Tsinghua University, China.
 
 
